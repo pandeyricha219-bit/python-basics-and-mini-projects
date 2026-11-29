@@ -11,3 +11,5 @@ Topic-wise Python fundamentals practice scripts and beginner CLI mini-projects.
 - `06_functions_recursion_and_exceptions`
 - `07_file_handling`
 - `mini_projects` (ATM, Audio to Text, Expense Tracker, Guessing Game, Password Strength Checker, To-Do List)
+## Practice Note
+Updated via local Git commit and push workflow.
